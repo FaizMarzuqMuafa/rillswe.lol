@@ -1,147 +1,225 @@
-# OURIN 3.5 — ULTIMATE EDITION (COMMONJS)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
+    <img src="assets/logo.png" width="220" alt="Ponytail, the lazy senior dev">
+  </picture>
+</p>
 
-<div align="center">
+<h1 align="center">Ponytail</h1>
 
-```
-          ██████╗ ██╗   ██╗██████╗ ██╗███╗   ██╗
-         ██╔═══██╗██║   ██║██╔══██╗██║████╗  ██║
-         ██║   ██║██║   ██║██████╔╝██║██╔██╗ ██║
-         ██║   ██║██║   ██║██╔══██╗██║██║╚██╗██║
-         ╚██████╔╝╚██████╔╝██║  ██║██║██║ ╚████║
-          ╚═════╝  ╚═════╝ ╚═╝  ╚═╝╚═╝╚═╝  ╚═══╝
-```
+<p align="center">
+  <em>He says nothing. He writes one line. It works.</em>
+</p>
 
-**Next-Generation Multi-Device WhatsApp Bot**  
-*Full CommonJS (CJS) • Cantarelllaa Baileys Core • Enhanced Feature Set • Security Channel Protection*
+<p align="center">
+  <a href="https://trendshift.io/repositories/50668?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-50668" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/50668" alt="DietrichGebert%2Fponytail | Trendshift" width="250" height="55"/></a>
+</p>
 
-</div>
+<p align="center">
+  <img src="https://img.shields.io/github/stars/DietrichGebert/ponytail?style=flat-square&color=111111&label=stars" alt="Stars">
+  <img src="https://img.shields.io/github/v/release/DietrichGebert/ponytail?style=flat-square&color=111111&label=release" alt="Release">
+  <img src="https://img.shields.io/npm/v/@dietrichgebert/ponytail?style=flat-square&color=111111&label=npm" alt="npm">
+  <img src="https://img.shields.io/badge/works%20with-20%20agents-111111?style=flat-square" alt="Works with 20 agents">
+  <img src="https://img.shields.io/badge/license-MIT-111111?style=flat-square" alt="MIT license">
+</p>
 
----
+<p align="center">
+  <a href="https://ponytail.dev/stories"><img src="assets/stories-banner.png" alt="Using Ponytail at work? Tell us your story" width="760"></a>
+</p>
 
-## 🌟 Ringkasan Rilis v3.5
+<p align="center">
+  <a href="https://trendshift.io/repositories/50668" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/50668/daily" alt="DietrichGebert/ponytail | Trendshift" width="250" height="55"/></a>
+  <a href="https://trendshift.io/repositories/50668" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/50668/weekly" alt="DietrichGebert/ponytail | Trendshift" width="250" height="55"/></a>
+  <a href="https://trendshift.io/repositories/50668?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-50668" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/50668/monthly?language=JavaScript" alt="DietrichGebert%2Fponytail | Trendshift monthly ranking" width="250" height="55"/></a>
+</p>
 
-Ourin 3.5 adalah versi pembaruan menyeluruh yang mengintegrasikan fitur-fitur pilihan dari multi-arsitektur ke dalam satu kesatuan native Ourin yang stabil, cepat, dan terorganisir.
+<p align="center">
+  <img src="assets/v5/hero.jpg" width="880" alt="Ponytail 5, rebuilt from the ground up: -53% code, -41% time, -26% cost, -45% tokens. And yet 98% of risky logic ships with a test, without Ponytail 68%.">
+</p>
 
-### 🔑 Sorotan Utama:
-1. **Full CommonJS Architecture (CJS)**:
-   - 100% source code menggunakan syntax standar CommonJS (`require` / `module.exports`).
-   - Tidak ada ketergantungan rapuh pada experimental ESM loaders.
-   - Kompatibilitas tinggi dengan ekosistem Node.js v22+.
-2. **WhatsApp Core: `cantarelllaa` (v1.1.18)**:
-   - Dukungan penuh untuk fitur modern WhatsApp: newsletter/channel reactions, community groups, ephemeral messages, dan interactive buttons.
-3. **Fitur Prioritas Termigrasi & Teruji**:
-   - **Alight Motion Premium (`.amprem`)**: Generate link aktivasi dan auto-claim magic link Alight Motion Premium.
-   - **React WhatsApp Channel (`.rch` / `.reactch`)**: Kirim reaksi emoji ke pesan WhatsApp Channel menggunakan socket native cantarelllaa dengan failover Cloud API.
-   - **Viu Premium (`.viuprem`)**: Pembuatan akun Viu Premium gratis terikat hardware Device ID.
-4. **Keamanan Sentral: Wajib Follow 2 Saluran WhatsApp**:
-   - Middleware terpusat yang memverifikasi keanggotaan pengguna di 2 channel resmi Ourin sebelum memberikan akses ke seluruh perintah bot.
-   - Fail-closed security architecture dengan mekanisme verifikasi resmi `.verif` dan pengecualian otomatis untuk Owner & Admin.
-5. **Koleksi Fitur Baru**:
-   - **Blackjack Casino Multiplayer (`.bj`)**: Meja kasino blackjack multipemain lengkap dengan dealer otomatis, hit, stand, dan double.
-   - **Peringatan & Radar Gempa BMKG (`.cekgempa`)**: Data gempa real-time M5.0+, gempa dirasakan, dan peta shakemap langsung dari BMKG.
-   - **Kamus Bahasa Daerah Indonesia (`.kamusdaerah`)**: Terjemahan bahasa daerah (Jawa, Sunda, Minang, Bali, dsb.) dua arah.
-   - **Kalkulator Zakat Syariah (`.zakat`)**: Zakat penghasilan, maal, emas, dan fitrah sesuai ketentuan BAZNAS.
-   - **Timer Produktivitas Pomodoro (`.pomodoro`)**: Manajemen waktu belajar/kerja 4 siklus fokus dan istirahat otomatis.
-   - **Anti Virtex & Crash Group (`.antivirtex`)**: Deteksi dan penghapusan otomatis karakter crash/virtex.
-   - **Audio Bass Booster (`.bass`)**: Equalizer bass boost via ffmpeg untuk voice note & audio.
-   - **TikTok Video Search (`.tiktoks`)**: Pencarian dan pengunduhan video TikTok tanpa watermark.
+<p align="center">
+  <strong>Ponytail 5: rebuilt from the ground up.</strong><br>
+  <strong>-53% code &middot; -41% time &middot; -26% cost &middot; -45% tokens</strong><br>
+  <strong>And yet: 98% of risky logic ships with a test.</strong> Without Ponytail: 68%.<br>
+  <sub>Benchmarked in Claude Code, the same agent with and without the skill: 39 tasks including a real FastAPI + React repo, Opus 5.5, 5 runs each. <a href="#numbers">Details</a>.</sub>
+</p>
 
----
-
-## 📂 Struktur Direktori
-
-Struktur bawaan Ourin 3.5 dipertahankan 100% tanpa mengubah arsitektur aslinya:
-
-```
-OURIN 3.5/
-├── assets/                  # Asset visual, font, audio, dan gambar bot
-├── case/                    # Handler case command utama (case/ourin.js)
-├── config.js                # Konfigurasi bot, owner, session, dan pairing
-├── data/                    # Dataset pendukung (kamus, json, dsb.)
-├── database/                # Penyimpanan lokal (lowdb / JSON storage)
-├── index.js                 # Entry point bot
-├── package.json             # Manifest dependency (CommonJS)
-├── plugins/                 # 770+ Plugin modular terbagi dalam 37 kategori
-│   ├── ai/                  # AI & LLM chat (GPT, Gemini, CharacterAI)
-│   ├── anime/               # Fitur informasi & gambar anime
-│   ├── asupan/              # Konten media asupan
-│   ├── cek/                 # Fitur cek/tes & fun validator
-│   ├── clan/                # Sistem clan & guild
-│   ├── convert/             # Media converter (stiker, audio, bass boost)
-│   ├── download/            # Media downloader (YT, TT, IG, FB, Pin)
-│   ├── fun/                 # Game teks & hiburan
-│   ├── game/                # Game interaktif (Blackjack, Tebak, Werewolf)
-│   ├── group/               # Manajemen grup & proteksi (antivirtex, antilink)
-│   ├── islamic/             # Fitur religi Islam (Adzan, Doa, Zakat)
-│   ├── main/                # Menu utama, help, ping, dan informasi bot
-│   ├── owner/               # Perintah khusus owner & channel tools
-│   ├── panel/               # Manajemen panel Pterodactyl
-│   ├── rpg/                 # Sistem game RPG terintegrasi
-│   ├── search/              # Pencarian web, lagu, video, BMKG gempa
-│   ├── tools/               # Alat bantu (amprem, viuprem, reactch, pomodoro)
-│   └── user/                # Verifikasi, profil, dan level user
-└── src/                     # Core engine
-    ├── connection.js        # WhatsApp socket connection (cantarelllaa)
-    ├── handler.js           # Central message dispatcher & middleware
-    └── lib/                 # Modul internal pendukung
-```
+<p align="center">
+  <sub><a href="i18n/README.es.md">Español</a> &middot; <a href="i18n/README.ko.md">한국어</a> &middot; <a href="i18n/README.zh-CN.md">简体中文</a> &middot; <a href="i18n/README.ja.md">日本語</a></sub>
+</p>
 
 ---
 
-## 🚀 Panduan Instalasi & Pengoperasian
+<p align="center">
+  <a href="https://ponytail.dev/soon"><img src="assets/waitlist-banner.png" alt="Something's coming, join the waitlist" width="760"></a>
+</p>
 
-### 1. Persyaratan Sistem
-- **Node.js**: Versi 20.x atau 22.x (Rekomendasi: Node.js v22+)
-- **FFmpeg**: Terpasang di sistem (`ffmpeg -version`)
-- **Git** & **Internet Connection**
+## Already built with Ponytail
 
-### 2. Instalasi Dependensi
-Jalankan perintah berikut di root folder project:
+<a href="https://theretriever.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/retriever-logo-dark.svg">
+    <img src="assets/retriever-logo-light.svg" height="128" alt="Retriever">
+  </picture>
+</a>
+
+---
+
+You know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, and replaces them with one.
+
+Ponytail puts him inside your AI agent.
+
+## Numbers
+
+<p align="center">
+  <img src="assets/v5/chart.png" width="880" alt="Share of the no-skill baseline. Lines of code: Ponytail v4.13 52%, Ponytail 5 47%. Output tokens: 57% and 55%. Cost: 84% and 74%. Time: 62% and 59%.">
+</p>
+
+<p align="center">
+  <img src="assets/v5/tests.png" width="880" alt="Half the code, and yet better: 98% of risky logic ships with a test (no skill 68%); the agent's own tests catch 66% of injected bugs (no skill 46%).">
+</p>
+
+Two things the chart does not show: in a blind comparison, Ponytail 5's replies beat the previous Ponytail's 110 to 67. And on the six security tasks (SQL injection, path traversal, forged tokens, rate limiting, malformed CSV rows, caching) it passed all 30 runs: less code, no less safe. Method, per-task tables and limits: [benchmarks/results/2026-10-07-agentic.md](benchmarks/results/2026-10-07-agentic.md).
+
+**The rule was never "fewest tokens."** It is: write only what the task needs, and never cut validation, error handling, security, or accessibility. The code ends up small because it is necessary, not golfed. Lower cost and latency are a side effect.
+
+## Before / after
+
+<p align="center">
+  <img src="assets/v5/beforeafter.png" width="880" alt="Add a date picker to the frontend. No skill: 335 lines, a calendar and a date picker built by hand. Ponytail 5: one 10-line file that reuses the repo's Input with type date, so the browser brings the calendar.">
+</p>
+
+You ask for a date picker. Without Ponytail, the agent installs a date picker library or builds a whole calendar by hand: 335 lines. Ponytail 5 first looks at what is already there: the repo has an `Input` component, and every browser has a date picker. It puts the two together. 10 lines.
+
+More survivors in [examples/](examples/).
+
+## The review, rebuilt
+
+<p align="center">
+  <img src="assets/v5/review.png" width="880" alt="The review, rebuilt. A real /ponytail-review finding from the benchmark: the change renamed a field, and an untouched file, src/routes/feed.js, now crashes. Must fix: the Atom feed now crashes on every request, with what this is, the problem, the fix, and what happens if we skip it. 100% of planted problems found, no skill 87%. 100% of problems outside the diff found, no skill 78%.">
+</p>
+
+`/ponytail-review` used to look only for code to cut. Now it reviews like the senior dev who gets paged when it breaks: it reads the code your change touches, not just the diff, and checks bugs, security, real load, missing tests, speed, and what to cut. Each finding says what the code does, what goes wrong, how to fix it, and what happens if you don't.
+
+## The audit, rebuilt
+
+<p align="center">
+  <img src="assets/v5/audit.png" width="880" alt="Your whole repo, ranked. Fix this first. A real /ponytail-audit from the benchmark on a warehouse stock repo: 1 must fix, office batches with 1,200 fail completely; 2 must fix, the import silently skips bad rows; 3 must fix, a mistyped SKU in an office batch is silently ignored; 4 should fix, the risky code paths have no tests; 5 nice to have, the API crashes on a body that isn't an object. Verdict: fix 1 first.">
+</p>
+
+`/ponytail-audit` runs the same checks on the whole repo. It maps the code first: entry points, how data moves, what load the project expects. Then it ranks what it finds and tells you what to fix first. The old audit only listed what to delete.
+
+## New in 5.3: the band
+
+<p align="center">
+  <img src="assets/band/band.png" width="880" alt="The ponytail band in Claude Code, above the prompt. Detail mode: cost $23.80, last turn $1.14, average $0.72 per turn; 56.7M tokens, 168k output, 33 turns; agent time 52m 14s; reuse 71%, 5 used, 2 new; tests passed after the last change. Compact mode shows the same in one line.">
+</p>
+
+In Claude Code, ponytail now shows a band above the prompt: what the current task costs, how many tokens and how much agent time it used, how often it reused existing code instead of writing new code, and whether the tests passed after the last change. Its buttons switch the level, run `/ponytail-review` or `/ponytail-audit`, copy the task as Markdown, and fold the band into one line. Don't want it? `/ponytail band` hides it, the same command brings it back. Needs Claude Code 2.1.290 or later, in the terminal or the desktop app. It does not show in the VS Code chat panel, cloud sessions or `claude -p`.
+
+<p align="center">
+  <img src="assets/band/board.png" width="880" alt="The ponytail board, a local page: 61 sessions, 20h 13m agent time, $285.30 and 492.5M tokens in the last 30 days; agent time per project over time; the latest sessions with their tests; active days and streak.">
+</p>
+
+**Board** opens a local page with every task across your projects: cost, agent time and tokens over time, every session with its tests, and the days you worked. By default, everything stays on your machine, in `~/.config/ponytail/band/`. `/ponytail band import` adds your past Claude Code sessions to it, with their cost, agent time and tokens.
+
+## How it works
+
+<p align="center">
+  <img src="assets/v5/ladder.png" width="880" alt="Before writing code, stop at the first rung that holds: 1 does this need to exist, 2 already in this codebase, 3 does the standard library do it, 4 a native platform feature, 5 an installed dependency, 6 can it be one line, 7 only then the minimum that works, plus one small test if it has logic.">
+</p>
+
+The ladder runs *after* it understands the problem, not instead of it: it reads the code the change touches and traces the real flow before picking a rung. Lazy about the solution, never about reading.
+
+Lazy, not negligent: trust-boundary validation, data-loss handling, security, and accessibility are never on the chopping block.
+
+Logic with a branch, a loop, a parser, money or security leaves one small test behind. Every reply ends with what was skipped or not checked and any risk you should know.
+
+## The prompt
+
+Ponytail is one prompt: [`skills/ponytail/SKILL.md`](skills/ponytail/SKILL.md). The compact version, for agents that read a rules file, is [`AGENTS.md`](AGENTS.md). Everything else in this repo loads that prompt into different agents.
+
+## Install
+
+**Claude Code**, as two separate prompts:
+
+```
+/plugin marketplace add DietrichGebert/ponytail
+```
+```
+/plugin install ponytail@ponytail
+```
+
+**Codex:**
+
 ```bash
-npm install --legacy-peer-deps
+codex plugin marketplace add DietrichGebert/ponytail
+codex plugin add ponytail@ponytail
 ```
 
-### 3. Konfigurasi Bot (`config.js`)
-Buka file `config.js` dan sesuaikan pengaturan dasar:
-```javascript
-module.exports = {
-  owner: {
-    name: "Nama Anda",
-    number: ["6281234567890"], // Nomor WhatsApp owner (tanpa + atau 0)
-  },
-  session: {
-    pairingNumber: "6281234567890", // Nomor bot untuk Pairing Code
-    usePairingCode: true,           // true = Pairing Code, false = QR Code
-  },
-  bot: {
-    name: "OURIN 3.5 DELUXE",
-    version: "3.5",
-    developer: "Your Name",
-  },
-  // ...
-};
-```
+Then open `/hooks` in Codex, trust its two lifecycle hooks, and start a new thread.
 
-### 4. Menjalankan Bot
-```bash
-# Menjalankan langsung:
-npm start
+**Any other agent:** copy [`AGENTS.md`](AGENTS.md) into your project, or ask your agent to install [`skills/ponytail/SKILL.md`](skills/ponytail/SKILL.md) as a skill. Step by step for Copilot, Cursor, OpenCode, Gemini and the rest: **[INSTALL.md](INSTALL.md)**.
 
-# Atau dengan node langsung:
-node index.js
-```
+That was it. He'd be proud. He won't say it.
 
----
+Active every session, with a handful of commands (see [Commands](#commands)). `/ponytail ultra` exists for when the codebase has wronged you personally. Startup and mode-change text shows the current mode.
 
-## 🔒 Sistem Keamanan: Saluran WhatsApp
+Only install ponytail from `DietrichGebert/ponytail` on GitHub or `@dietrichgebert/ponytail` on npm. It never ships `.exe` or `.dll` files; a copy that does is not mine.
 
-Untuk menjaga integritas komunitas resmi, bot dilengkapi middleware pemeriksaan saluran resmi:
-- **Channel 1:** `https://whatsapp.com/channel/0029VaBOlsv002TEjlntTE2D`
-- **Channel 2:** `https://whatsapp.com/channel/0029Vb8xSqi0AgWJaiZ9Qm16`
+## Commands
 
-Pengguna baru yang belum terverifikasi akan dibatasi hingga mereka mengikuti kedua saluran dan mengetik `.verif`. Owner dan admin grup memiliki hak pengecualian otomatis (bypass).
+| Command | What it does |
+|---------|--------------|
+| `/ponytail [lite \| full \| ultra \| off]` | Set the intensity, or turn it off. No argument switches ponytail on at the default level if it is off, and otherwise reports the current level. |
+| `/ponytail band [on \| off]` | Claude Code only: hide or show the band above the prompt. No argument switches it. The level stays. |
+| `/ponytail band import` | Claude Code only: add your past Claude Code sessions to the board, with their cost, agent time and tokens. |
+| `/ponytail-review` | Review the current diff like the senior dev who gets paged when it breaks: bugs, security, real load, risky code without a test, slow paths, and what to cut. Each finding says what the code does, what goes wrong, how to fix it, and what happens if you don't. Name a target in plain words to narrow or widen it: `uncommitted`, `staged`, `branch`, or a PR link. |
+| `/ponytail-audit` | The same check for the whole repo, most important first. |
+| `/ponytail-debt` | Harvest the `shortcut:` comments you've deferred into a ledger, so "later" doesn't become "never". |
+| `/ponytail-gain` | Show the measured impact scoreboard (less code, less cost, more speed) from the benchmark. |
+| `/ponytail-help` | Quick reference for the commands above. |
 
----
+Commands need a skill-capable host (Claude Code, Codex, Devin CLI, OpenCode, Gemini, Antigravity CLI, pi, Hermes Agent, Qoder, Grok Build). In Codex CLI and the IDE extension they're skills under the plugin's namespace; invoke with `$ponytail:ponytail-review`. Cursor with the [hooks](INSTALL.md#cursor) gets `/ponytail` level switching only, typed as a plain message. The instruction-only adapters (Cursor's rule file, Windsurf, Cline, Copilot, Kiro, Antigravity's `AGENTS.md` fallback) load the always-on ruleset without the commands.
 
-## 📄 Lisensi & Hak Cipta
-Project Ourin 3.5 dikembangkan untuk keperluan otomasi pesan WhatsApp berbasis CommonJS berkinerja tinggi.
+## FAQ
+
+**Does it need a config file?**
+No. An optional `~/.config/ponytail/config.json` or `PONYTAIL_DEFAULT_MODE` env var can set the default level, but nothing is required.
+
+**Why does it write `shortcut:` comments?**
+They mark a deliberate shortcut and when to revisit it, and `/ponytail-debt` collects them into a ledger. Want another word, or none? Say so in your project's `CLAUDE.md` or `AGENTS.md`, then run `/ponytail-debt <your word>`.
+
+**What if I really need the 120-line cache class?**
+You don't. Insist anyway and he'll build it. Slowly. Correctly. While looking at you.
+
+**Does it scale?**
+The code you never wrote scales infinitely. Zero bugs, zero CVEs, 100% uptime since forever.
+
+**Why "ponytail"?**
+You know exactly why.
+
+## Sponsors
+
+<p align="center">
+  <a href="https://greenpt.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/logo-greenpt-dark.svg">
+      <img src="assets/logo-greenpt.svg" width="260" alt="GreenPT">
+    </picture>
+  </a>
+</p>
+
+## License
+
+[MIT](LICENSE). The shortest license that works.
+
+## Star History
+
+<a href="https://www.star-history.com/dietrichgebert/ponytail#history">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=DietrichGebert/ponytail&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=DietrichGebert/ponytail&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=DietrichGebert/ponytail&type=Date" />
+ </picture>
+</a>
